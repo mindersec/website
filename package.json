@@ -10,8 +10,6 @@
     "production": "mix --production"
   },
   "devDependencies": {
-    "@alpinejs/collapse": "^3.14.8",
-    "alpinejs": "^3.14.8",
     "autoprefixer": "^10.4.20",
     "clean-webpack-plugin": "^4.0.0",
     "laravel-mix": "^6.0.29",

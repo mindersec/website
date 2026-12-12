@@ -4,6 +4,8 @@
 const { rotate, scale } = require('tailwindcss/defaultTheme');
 
 module.exports = {
+  darkMode: 'class',
+
   theme: {
     extend: {
 
@@ -30,9 +32,9 @@ module.exports = {
       fontFamily: {
         'sans': ['Figtree', 'sans-serif'],
       },
-      
+
       borderColor: {
-        DEFAULT: '#d4e5f5',
+        DEFAULT: 'var(--border-color, #e2e6f0)',
       },
 
       borderRadius: {
@@ -67,6 +69,7 @@ module.exports = {
     boxShadow: {
       DEFAULT: '0 .375rem 1.25rem -.25rem rgba(0, 0, 0, 0.1)',
       sm: '0 .125rem .25rem 0 rgba(0, 0, 0, 0.05)',
+      lift: '0 18px 50px -20px var(--shadow-color, rgba(15, 23, 42, 0.25))',
       none: 'none',
     },
 
@@ -76,7 +79,7 @@ module.exports = {
       inherit: 'inherit',
       white: '#fff',
       black: '#000',
-      accent: 'var(--accent, #006bb6)',
+      accent: 'var(--accent, #6f2af5)',
 
       'gray': {
         50: '#f8fafc',
@@ -104,9 +107,16 @@ module.exports = {
         900: '#471717'
       },
 
+      'page': 'var(--bg, #f6f7fb)',
+      'surface': 'var(--surface, #ffffff)',
+      'surface-2': 'var(--surface-2, #eef1f9)',
       'text': 'var(--text-color, #0f172A)',
       'heading': 'var(--heading-color, #0f172A)',
-      'border': 'var(--border-color, #d4e5f5)',
+      'muted': 'var(--muted-color, #5b6478)',
+      'border': 'var(--border-color, #e2e6f0)',
+      'accent': 'var(--accent, #6f2af5)',
+      'accent-soft': 'var(--accent-soft, #ede7ff)',
+      'accent-text': 'var(--accent-text, #5a17d6)',
     },
   },
 
